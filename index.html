@@ -194,8 +194,7 @@ html{scroll-padding-top:calc(var(--th,70px) + 64px)}
 </div></div></div>
 <script>
 /* ===== FIREBASE INDEPENDIENTE: pega aquí la config del proyecto de La Clínica (si queda null funciona en modo local) ===== */
-const FB=null;
-/* Ej: const FB={apiKey:"...",authDomain:"...",projectId:"...",appId:"..."}; */
+const FB={apiKey:"AIzaSyDfeTrVzMX45a7z-ayClFAcf0PFQHEoMH0",authDomain:"laclinicadelcelular-ve.firebaseapp.com",projectId:"laclinicadelcelular-ve",appId:"1:235111899967:web:48ae1984e45056bb93698a"};
 const DEPTS={rep:'Reparaciones',man:'Mantenimiento y mejoras',soft:'Software y servicios',dig:'Servicios digitales',jue:'Juegos y recargas'};
 const STAT=['Recibido','En diagnóstico','Esperando aprobación','En reparación','Listo para entregar','Entregado'];
 const it=(id,dept,name,desc,mode,price,pay,vars)=>({id,dept,name,desc,mode,price,pay:pay||'ambos',av:'Disponible',vars:(vars||[]).map(x=>({n:x[0],p:x[1]}))});
